@@ -1,0 +1,148 @@
+sunspire_shell:
+  Id: PAPER
+  Display: '&6&lТанковый снаряд 120/125мм'
+  ItemModel: sunspire:shell_125mm
+  Lore:
+  - '&7Боеприпас ОБТ Sunspire Modern'
+  - '&bПКМ по танку — зарядить | Shift+ПКМ — до полного БК'
+
+sunspire_artillery_shell:
+  Id: PAPER
+  Display: '&c&lГаубичный ОФ снаряд 152/155мм'
+  ItemModel: sunspire:artillery_shell
+  Lore:
+  - '&7Боеприпас САУ (Paladin / Коалиция-СВ)'
+  - '&bПКМ по САУ — зарядить | Shift+ПКМ — до полного БК'
+
+sunspire_fuel:
+  Id: PAPER
+  Display: '&a&lТопливная канистра (400 л)'
+  ItemModel: sunspire:fuel_canister
+  Lore:
+  - '&7Топливо для техники Sunspire Modern'
+  - '&bПКМ по технике — заправить'
+
+sunspire_smoke:
+  Id: PAPER
+  Display: '&b&lДымовая граната «Туча»'
+  ItemModel: sunspire:smoke_canister
+  Lore:
+  - '&7Кассета дымовой завесы'
+  - '&bПКМ по танку — зарядить'
+
+sunspire_tow_cable:
+  Id: PAPER
+  Display: '&e&lБуксировочный трос'
+  ItemModel: sunspire:tow_cable
+  Lore:
+  - '&7Буксирует любую технику'
+  - '&bПКМ по тягачу -> ПКМ по прицепу'
+
+sunspire_tank_t90m:
+  Id: PAPER
+  Display: '&6&lТ-90М «Прорыв»'
+  ItemModel: sunspire:tank_t90m
+  Lore:
+  - '&7ПКМ по земле — развернуть танк'
+
+sunspire_tank_leopard2a6m:
+  Id: PAPER
+  Display: '&6&lLeopard 2A6M CAN'
+  ItemModel: sunspire:tank_leopard2a6m
+  Lore:
+  - '&7ПКМ по земле — развернуть танк'
+
+sunspire_tank_m1a1:
+  Id: PAPER
+  Display: '&6&lM1A1 Abrams'
+  ItemModel: sunspire:tank_m1a1
+  Lore:
+  - '&7ПКМ по земле — развернуть танк'
+
+sunspire_tank_raamsagol:
+  Id: PAPER
+  Display: '&6&lRa''am Sagol (Merkava)'
+  ItemModel: sunspire:tank_raamsagol
+  Lore:
+  - '&7ПКМ по земле — развернуть танк'
+
+sunspire_tank_gepard:
+  Id: PAPER
+  Display: '&6&lFlakpanzer Gepard'
+  ItemModel: sunspire:tank_gepard
+  Lore:
+  - '&7ЗСУ | 2×35мм Oerlikon KDA'
+  - '&7ПКМ по земле — развернуть'
+
+sunspire_tank_tunguska:
+  Id: PAPER
+  Display: '&6&l2К22 «Тунгуска»'
+  ItemModel: sunspire:tank_tunguska
+  Lore:
+  - '&7ЗСУ | 2×30мм 2А38М'
+  - '&7ПКМ по земле — развернуть'
+
+sunspire_tank_paladin:
+  Id: PAPER
+  Display: '&6&lM109A6 Paladin'
+  ItemModel: sunspire:tank_paladin
+  Lore:
+  - '&7САУ | 155мм гаубица M284'
+  - '&7ПКМ по земле — развернуть'
+
+sunspire_tank_koalitsiya:
+  Id: PAPER
+  Display: '&6&l2С35 «Коалиция-СВ»'
+  ItemModel: sunspire:tank_koalitsiya
+  Lore:
+  - '&7САУ | 152мм гаубица 2А88'
+  - '&7ПКМ по земле — развернуть'
+
+sunspire_rocket_nur:
+  Id: PAPER
+  Display: '&6&lНУР Ракета (Воздух-Земля)'
+  ItemModel: sunspire:rocket_nur
+  Lore:
+  - '&7ПКМ по самолёту — подвесить (+4 НУР)'
+
+sunspire_aircraft_ammo:
+  Id: PAPER
+  Display: '&e&lЛента 30мм/25мм пушки'
+  ItemModel: sunspire:aircraft_ammo
+  Lore:
+  - '&7ПКМ по самолёту — зарядить (+100 сн.)'
+
+sunspire_flare_cartridge:
+  Id: PAPER
+  Display: '&b&lКассета ЛТЦ'
+  ItemModel: sunspire:flare_cartridge
+  Lore:
+  - '&7ПКМ по самолёту — зарядить (+4 залпа)'
+
+sunspire_plane_su57:
+  Id: PAPER
+  Display: '&b&lСу-57 «Felon»'
+  ItemModel: sunspire:plane_su57
+  Lore:
+  - '&7ПКМ по земле — развернуть самолёт'
+
+sunspire_plane_su25:
+  Id: PAPER
+  Display: '&b&lСу-25 «Грач»'
+  ItemModel: sunspire:plane_su25
+  Lore:
+  - '&7ПКМ по земле — развернуть самолёт'
+
+sunspire_plane_f35a:
+  Id: PAPER
+  Display: '&b&lF-35A Lightning II'
+  ItemModel: sunspire:plane_f35a
+  Lore:
+  - '&7ПКМ по земле — развернуть самолёт'
+
+sunspire_plane_a10c:
+  Id: PAPER
+  Display: '&b&lA-10C Thunderbolt II'
+  ItemModel: sunspire:plane_a10c
+  Lore:
+  - '&7ПКМ по земле — развернуть самолёт'

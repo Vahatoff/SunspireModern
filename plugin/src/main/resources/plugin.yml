@@ -1,0 +1,23 @@
+name: SunspireModern
+version: 1.0.0
+main: ru.navihacker.sunspire.SunspireModernPlugin
+api-version: '26.3'
+description: Sunspire Modern — realistic modern armor (4 MBTs, 2 SPAAGs, 2 SPGs) & combat jets with custom GUI hangar, ordnance, Rust physics, fuel, towing & MythicMobs/ModelEngine/ItemsAdder/Nexo support.
+authors: [NaVi_Hacker_Style]
+softdepend: [SunspireAPI, MythicMobs, ModelEngine, ItemsAdder, Nexo]
+
+commands:
+  tank:
+    description: Open hangar menu, spawn, give item, load, refuel, tow, inspect, or remove Sunspire Modern ground vehicles
+    aliases: [sunspire, ssm, t90m]
+    usage: /tank <menu|spawn|give|shell|he|ammo|fuel|smoke|tow|untow|list|remove|removeall|help>
+    permission: sunspiremodern.admin
+  plane:
+    description: Open air hangar menu, spawn, give item, arm, refuel, tow, inspect, or remove Sunspire Modern combat aircraft
+    aliases: [aircraft, jet, air]
+    usage: /plane <menu|spawn|give|rocket|ammo|flare|fuel|tow|untow|list|remove|removeall|help>
+    permission: sunspiremodern.admin
+permissions:
+  sunspiremodern.admin:
+    description: Allows spawning and managing Sunspire Modern armored vehicles
+    default: op

@@ -1,0 +1,183 @@
+info:
+  namespace: sunspire
+items:
+  shell:
+    display_name: "&6&lТанковый снаряд 120/125мм"
+    lore:
+      - "&7Боеприпас ОБТ Sunspire Modern"
+      - "&bПКМ по танку — зарядить | Shift+ПКМ — до полного БК"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: "item/shell_125mm"
+  artillery_shell:
+    display_name: "&c&lГаубичный ОФ снаряд 152/155мм"
+    lore:
+      - "&7Боеприпас САУ Sunspire Modern (Paladin / Коалиция-СВ)"
+      - "&bПКМ по САУ — зарядить | Shift+ПКМ — до полного БК"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: "item/artillery_shell"
+  fuel:
+    display_name: "&a&lТопливная канистра (400 л)"
+    lore:
+      - "&7Дизель / керосин для техники Sunspire Modern"
+      - "&bПКМ по танку — заправить"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: "item/fuel_canister"
+  smoke:
+    display_name: "&b&lДымовая граната «Туча»"
+    lore:
+      - "&7Кассета дымовой завесы"
+      - "&bПКМ по танку — зарядить"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: "item/smoke_canister"
+  tow_cable:
+    display_name: "&e&lБуксировочный трос"
+    lore:
+      - "&7Тянет любую технику (в строю или подбитую)"
+      - "&bПКМ по тягачу, затем ПКМ по прицепу"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: "item/tow_cable"
+  tank_t90m:
+    display_name: "&6&lТ-90М «Прорыв»"
+    lore:
+      - "&7ОБТ Sunspire Modern | 125мм 2А46М-5"
+      - "&bПКМ по земле — развернуть"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: "item/tank_t90m"
+  tank_leopard2a6m:
+    display_name: "&6&lLeopard 2A6M CAN"
+    lore:
+      - "&7ОБТ Sunspire Modern | 120мм Rh-120 L/55"
+      - "&bПКМ по земле — развернуть"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: "item/tank_leopard2a6m"
+  tank_m1a1:
+    display_name: "&6&lM1A1 Abrams"
+    lore:
+      - "&7ОБТ Sunspire Modern | 120мм M256"
+      - "&bПКМ по земле — развернуть"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: "item/tank_m1a1"
+  tank_raamsagol:
+    display_name: "&6&lRa'am Sagol (Merkava)"
+    lore:
+      - "&7ОБТ Sunspire Modern | 120мм MG251"
+      - "&bПКМ по земле — развернуть"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: "item/tank_raamsagol"
+  tank_gepard:
+    display_name: "&6&lFlakpanzer Gepard"
+    lore:
+      - "&7ЗСУ Sunspire Modern | 2×35мм Oerlikon KDA"
+      - "&bПКМ по земле — развернуть"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: "item/tank_gepard"
+  tank_tunguska:
+    display_name: "&6&l2К22 «Тунгуска»"
+    lore:
+      - "&7ЗСУ Sunspire Modern | 2×30мм 2А38М"
+      - "&bПКМ по земле — развернуть"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: "item/tank_tunguska"
+  tank_paladin:
+    display_name: "&6&lM109A6 Paladin"
+    lore:
+      - "&7САУ Sunspire Modern | 155мм гаубица M284"
+      - "&bПКМ по земле — развернуть"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: "item/tank_paladin"
+  tank_koalitsiya:
+    display_name: "&6&l2С35 «Коалиция-СВ»"
+    lore:
+      - "&7САУ Sunspire Modern | 152мм гаубица 2А88"
+      - "&bПКМ по земле — развернуть"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: "item/tank_koalitsiya"
+  rocket_nur:
+    display_name: "&6&lНУР Ракета (Воздух-Земля)"
+    lore:
+      - "&7Блок/ракета НУР для авиации Sunspire Modern"
+      - "&bПКМ по самолёту — подвесить (+4 НУР)"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: "item/rocket_nur"
+  aircraft_ammo:
+    display_name: "&e&lЛента 30мм/25мм пушки"
+    lore:
+      - "&7Боекомплект авиапушки (100 сн./коробка)"
+      - "&bПКМ по самолёту — зарядить"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: "item/aircraft_ammo"
+  flare_cartridge:
+    display_name: "&b&lКассета ЛТЦ (Тепловые ловушки)"
+    lore:
+      - "&7Ложные тепловые цели (+4 залпа)"
+      - "&bПКМ по самолёту — зарядить"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: "item/flare_cartridge"
+  plane_su57:
+    display_name: "&b&lСу-57 «Felon»"
+    lore:
+      - "&7Истребитель 5-го поколения | ГШ-30-1 + С-8"
+      - "&bПКМ по полосе — развернуть"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: "item/plane_su57"
+  plane_su25:
+    display_name: "&b&lСу-25 «Грач»"
+    lore:
+      - "&7Бронированный штурмовик | ГШ-30-2 + тяж. С-24Б"
+      - "&bПКМ по полосе — развернуть"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: "item/plane_su25"
+  plane_f35a:
+    display_name: "&b&lF-35A Lightning II"
+    lore:
+      - "&7Стелс-многоцелевой | GAU-22 + APKWS"
+      - "&bПКМ по полосе — развернуть"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: "item/plane_f35a"
+  plane_a10c:
+    display_name: "&b&lA-10C Thunderbolt II"
+    lore:
+      - "&7Штурмовик | GAU-8/A BRRRT + 20x Hydra"
+      - "&bПКМ по полосе — развернуть"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: "item/plane_a10c"

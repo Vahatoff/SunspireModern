@@ -1,0 +1,1 @@
+{"parent": "minecraft:item/generated", "textures": {"layer0": "sunspire:item/gui_panel_accent"}, "display": {"gui": {"scale": [1.13, 1.13, 1.0]}}}

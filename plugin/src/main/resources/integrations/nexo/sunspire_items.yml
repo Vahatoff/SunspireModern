@@ -1,0 +1,179 @@
+sunspire_shell:
+  itemname: "<gold><bold>Танковый снаряд 120/125мм"
+  material: PAPER
+  lore:
+    - "<gray>Боеприпас ОБТ Sunspire Modern"
+    - "<aqua>ПКМ по танку — зарядить | Shift+ПКМ — до полного БК"
+  Components:
+    item_model: "sunspire:shell_125mm"
+
+sunspire_artillery_shell:
+  itemname: "<red><bold>Гаубичный ОФ снаряд 152/155мм"
+  material: PAPER
+  lore:
+    - "<gray>Боеприпас САУ (Paladin / Коалиция-СВ)"
+    - "<aqua>ПКМ по САУ — зарядить | Shift+ПКМ — до полного БК"
+  Components:
+    item_model: "sunspire:artillery_shell"
+
+sunspire_fuel:
+  itemname: "<green><bold>Топливная канистра (400 л)"
+  material: PAPER
+  lore:
+    - "<gray>Дизель / керосин для техники Sunspire Modern"
+    - "<aqua>ПКМ по танку — заправить"
+  Components:
+    item_model: "sunspire:fuel_canister"
+
+sunspire_smoke:
+  itemname: "<aqua><bold>Дымовая граната «Туча»"
+  material: PAPER
+  lore:
+    - "<gray>Кассета дымовой завесы"
+    - "<aqua>ПКМ по танку — зарядить"
+  Components:
+    item_model: "sunspire:smoke_canister"
+
+sunspire_tow_cable:
+  itemname: "<yellow><bold>Буксировочный трос"
+  material: PAPER
+  lore:
+    - "<gray>Тянет любую технику (в строю или подбитую)"
+    - "<aqua>ПКМ по тягачу, затем ПКМ по прицепу"
+  Components:
+    item_model: "sunspire:tow_cable"
+
+sunspire_tank_t90m:
+  itemname: "<gold><bold>Т-90М «Прорыв»"
+  material: PAPER
+  lore:
+    - "<gray>ОБТ Sunspire Modern | 125мм 2А46М-5"
+    - "<aqua>ПКМ по земле — развернуть"
+  Components:
+    item_model: "sunspire:tank_t90m"
+
+sunspire_tank_leopard2a6m:
+  itemname: "<gold><bold>Leopard 2A6M CAN"
+  material: PAPER
+  lore:
+    - "<gray>ОБТ Sunspire Modern | 120мм Rh-120 L/55"
+    - "<aqua>ПКМ по земле — развернуть"
+  Components:
+    item_model: "sunspire:tank_leopard2a6m"
+
+sunspire_tank_m1a1:
+  itemname: "<gold><bold>M1A1 Abrams"
+  material: PAPER
+  lore:
+    - "<gray>ОБТ Sunspire Modern | 120мм M256"
+    - "<aqua>ПКМ по земле — развернуть"
+  Components:
+    item_model: "sunspire:tank_m1a1"
+
+sunspire_tank_raamsagol:
+  itemname: "<gold><bold>Ra'am Sagol (Merkava)"
+  material: PAPER
+  lore:
+    - "<gray>ОБТ Sunspire Modern | 120мм MG251"
+    - "<aqua>ПКМ по земле — развернуть"
+  Components:
+    item_model: "sunspire:tank_raamsagol"
+
+sunspire_tank_gepard:
+  itemname: "<gold><bold>Flakpanzer Gepard"
+  material: PAPER
+  lore:
+    - "<gray>ЗСУ Sunspire Modern | 2×35мм Oerlikon KDA"
+    - "<aqua>ПКМ по земле — развернуть"
+  Components:
+    item_model: "sunspire:tank_gepard"
+
+sunspire_tank_tunguska:
+  itemname: "<gold><bold>2К22 «Тунгуска»"
+  material: PAPER
+  lore:
+    - "<gray>ЗСУ Sunspire Modern | 2×30мм 2А38М"
+    - "<aqua>ПКМ по земле — развернуть"
+  Components:
+    item_model: "sunspire:tank_tunguska"
+
+sunspire_tank_paladin:
+  itemname: "<gold><bold>M109A6 Paladin"
+  material: PAPER
+  lore:
+    - "<gray>САУ Sunspire Modern | 155мм гаубица M284"
+    - "<aqua>ПКМ по земле — развернуть"
+  Components:
+    item_model: "sunspire:tank_paladin"
+
+sunspire_tank_koalitsiya:
+  itemname: "<gold><bold>2С35 «Коалиция-СВ»"
+  material: PAPER
+  lore:
+    - "<gray>САУ Sunspire Modern | 152мм гаубица 2А88"
+    - "<aqua>ПКМ по земле — развернуть"
+  Components:
+    item_model: "sunspire:tank_koalitsiya"
+
+sunspire_rocket_nur:
+  itemname: "<gold><bold>НУР Ракета (Воздух-Земля)"
+  material: PAPER
+  lore:
+    - "<gray>Авиационный боеприпас Sunspire Modern"
+    - "<aqua>ПКМ по самолёту — подвесить (+4 НУР)"
+  Components:
+    item_model: "sunspire:rocket_nur"
+
+sunspire_aircraft_ammo:
+  itemname: "<yellow><bold>Лента 30мм/25мм пушки"
+  material: PAPER
+  lore:
+    - "<gray>Боекомплект авиапушки (+100 сн.)"
+    - "<aqua>ПКМ по самолёту — зарядить"
+  Components:
+    item_model: "sunspire:aircraft_ammo"
+
+sunspire_flare_cartridge:
+  itemname: "<aqua><bold>Кассета ЛТЦ (Тепловые ловушки)"
+  material: PAPER
+  lore:
+    - "<gray>Ложные тепловые цели (+4 залпа)"
+    - "<aqua>ПКМ по самолёту — зарядить"
+  Components:
+    item_model: "sunspire:flare_cartridge"
+
+sunspire_plane_su57:
+  itemname: "<aqua><bold>Су-57 «Felon»"
+  material: PAPER
+  lore:
+    - "<gray>Истребитель | ГШ-30-1 + НУР С-8"
+    - "<yellow>ПКМ по земле — развернуть"
+  Components:
+    item_model: "sunspire:plane_su57"
+
+sunspire_plane_su25:
+  itemname: "<aqua><bold>Су-25 «Грач»"
+  material: PAPER
+  lore:
+    - "<gray>Штурмовик | ГШ-30-2 + тяжёлые НУР С-24Б"
+    - "<yellow>ПКМ по земле — развернуть"
+  Components:
+    item_model: "sunspire:plane_su25"
+
+sunspire_plane_f35a:
+  itemname: "<aqua><bold>F-35A Lightning II"
+  material: PAPER
+  lore:
+    - "<gray>Стелс-истребитель | GAU-22 + APKWS"
+    - "<yellow>ПКМ по земле — развернуть"
+  Components:
+    item_model: "sunspire:plane_f35a"
+
+sunspire_plane_a10c:
+  itemname: "<aqua><bold>A-10C Thunderbolt II"
+  material: PAPER
+  lore:
+    - "<gray>Штурмовик | GAU-8/A BRRRT + 20x Hydra"
+    - "<yellow>ПКМ по земле — развернуть"
+  Components:
+    item_model: "sunspire:plane_a10c"

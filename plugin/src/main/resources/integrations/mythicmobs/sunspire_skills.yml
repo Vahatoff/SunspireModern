@@ -1,0 +1,29 @@
+# Готовые скиллы MythicMobs для взаимодействия с бронетехникой Sunspire Modern
+
+Sunspire_RPG_Strike:
+  Conditions:
+  - nearsunspiretank{radius=12} true
+  Skills:
+  - effect:particles{p=flame;amount=15;hS=0.4;vS=0.4;speed=0.08} @target
+  - effect:sound{s=entity.generic.explode;v=2.0;p=0.8} @target
+  - sunspiredamagetank{amount=45;radius=5} @target
+
+Sunspire_Repair_Aura:
+  Skills:
+  - sunspirerepairtank{amount=35;radius=6} @selflocation
+  - sunspirerefueltank{amount=200;radius=6} @selflocation
+
+Sunspire_AirDrop_T90M:
+  Skills:
+  - sunspirespawntank{type=t90m} @targetlocation
+
+Sunspire_CAS_Su25:
+  Skills:
+  - sunspirespawnplane{type=su25} @targetlocation
+
+Sunspire_AA_Strike:
+  Conditions:
+  - nearsunspireplane{radius=18} true
+  Skills:
+  - effect:particles{p=crit;amount=20;hS=0.6;vS=0.6;speed=0.15} @target
+  - sunspiredamageplane{amount=45;radius=10} @target

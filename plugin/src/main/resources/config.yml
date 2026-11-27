@@ -1,0 +1,388 @@
+# Sunspire Modern — MBT Configuration
+global:
+  break-fragile-blocks: true    # crush glass, leaves, fences, crops on contact
+  ram-damage: 10.0              # damage dealt when ramming entities at speed
+  break-blocks: true            # shell explosion destroys terrain when hitting ground
+  starting-ammo: 0              # 0 = load shells manually with RMB
+  starting-smoke-ammo: 0        # 0 = load smoke canisters manually with RMB
+  aircraft-starting-ordnance-percent: 0.0 # 0 = load НУР/ammo/flares manually with RMB (or 100 for instant sortie)
+  rockets-per-item: 4           # НУР rockets loaded per rocket item
+  cannon-ammo-per-box: 100      # 30mm/25mm rounds loaded per ammo box
+  flares-per-pack: 4            # ЛТЦ flare salvos loaded per pack
+  starting-fuel-percent: 100.0  # initial vehicle fuel % on spawn (0-100)
+  fuel-per-canister: 400.0      # liters added per jerrycan
+  tow-max-attach-distance: 16.0 # max distance between tanks to attach tow cable
+  tow-break-distance: 20.0      # max cable stretch distance before snapping
+  explosion-damage-scale: 12.0  # damage multiplier for TNT/creeper/external explosions
+  projectile-damage-scale: 1.25 # damage scale from non-player arrows/fireballs/Mythic projectiles
+  melee-damage-scale: 0.65      # damage scale from hostile mobs / MythicMobs melee hits
+
+tanks:
+  t90m:
+    max-hp: 220.0
+    max-ammo: 20
+    max-smoke-ammo: 6
+    max-fuel: 1200.0
+    fuel-burn-per-block: 0.75
+    fuel-idle-per-sec: 0.08
+    max-forward-speed: 0.26     # ~18.7 km/h
+    max-reverse-speed: 0.11     # ~7.9 km/h
+    acceleration: 0.012
+    turn-speed-deg: 1.65
+    turret-yaw-speed-deg: 2.2
+    turret-pitch-speed-deg: 1.1
+    min-pitch-deg: -5.0
+    max-pitch-deg: 14.0
+    reload-seconds: 5.5
+    smoke-cooldown-seconds: 15.0
+    muzzle-velocity: 4.8
+    gravity: 0.040
+    explosion-power: 4.5
+    direct-damage: 50.0
+    shell-blast-damage: 75.0
+
+  leopard2a6m:
+    max-hp: 235.0
+    max-ammo: 22
+    max-smoke-ammo: 8
+    max-fuel: 1160.0
+    fuel-burn-per-block: 0.85
+    fuel-idle-per-sec: 0.09
+    max-forward-speed: 0.30     # ~21.6 km/h
+    max-reverse-speed: 0.18     # ~13.0 km/h
+    acceleration: 0.014
+    turn-speed-deg: 1.85
+    turret-yaw-speed-deg: 2.7
+    turret-pitch-speed-deg: 1.4
+    min-pitch-deg: -9.0
+    max-pitch-deg: 18.0
+    reload-seconds: 5.2
+    smoke-cooldown-seconds: 14.0
+    muzzle-velocity: 5.8        # Rh-120 L/55 flat trajectory
+    gravity: 0.030
+    explosion-power: 4.2
+    direct-damage: 55.0
+    shell-blast-damage: 82.0
+
+  m1a1:
+    max-hp: 215.0
+    max-ammo: 24
+    max-smoke-ammo: 6
+    max-fuel: 1900.0            # huge tank, thirsty AGT1500 gas turbine
+    fuel-burn-per-block: 1.65
+    fuel-idle-per-sec: 0.35
+    max-forward-speed: 0.32     # ~23.0 km/h
+    max-reverse-speed: 0.20     # ~14.4 km/h
+    acceleration: 0.016
+    turn-speed-deg: 2.00
+    turret-yaw-speed-deg: 2.9
+    turret-pitch-speed-deg: 1.5
+    min-pitch-deg: -10.0
+    max-pitch-deg: 20.0
+    reload-seconds: 4.8
+    smoke-cooldown-seconds: 15.0
+    muzzle-velocity: 5.2
+    gravity: 0.035
+    explosion-power: 4.3
+    direct-damage: 50.0
+    shell-blast-damage: 72.0
+
+  raamsagol:
+    max-hp: 280.0               # heavy front-engine fortress armor
+    max-ammo: 20
+    max-smoke-ammo: 8
+    max-fuel: 1400.0
+    fuel-burn-per-block: 0.95
+    fuel-idle-per-sec: 0.10
+    max-forward-speed: 0.23     # ~16.6 km/h
+    max-reverse-speed: 0.14     # ~10.1 km/h
+    acceleration: 0.010
+    turn-speed-deg: 1.45
+    turret-yaw-speed-deg: 2.0
+    turret-pitch-speed-deg: 1.1
+    min-pitch-deg: -7.5
+    max-pitch-deg: 20.0
+    reload-seconds: 6.0
+    smoke-cooldown-seconds: 14.0
+    muzzle-velocity: 4.6
+    gravity: 0.042
+    explosion-power: 5.4        # heavy blast radius & armor punch
+    direct-damage: 62.0
+    shell-blast-damage: 90.0
+  gepard:
+    max-hp: 175.0
+    max-ammo: 400
+    max-smoke-ammo: 6
+    max-fuel: 980.0
+    fuel-burn-per-block: 0.80
+    fuel-idle-per-sec: 0.09
+    max-forward-speed: 0.29
+    max-reverse-speed: 0.15
+    acceleration: 0.015
+    turn-speed-deg: 1.95
+    turret-yaw-speed-deg: 5.5
+    turret-pitch-speed-deg: 3.8
+    min-pitch-deg: -5.0
+    max-pitch-deg: 85.0
+    reload-seconds: 0.15        # 2x35mm Oerlikon KDA rapid burst
+    smoke-cooldown-seconds: 14.0
+    muzzle-velocity: 5.8
+    gravity: 0.008
+    explosion-power: 0.0
+    direct-damage: 32.0
+    shell-blast-damage: 2.0     # low chip damage vs heavy armor
+    air-damage: 32.0            # lethal anti-air 35mm shredder
+    bullet-damage-multiplier: 2.6
+    shell-damage-multiplier: 1.50
+  tunguska:
+    max-hp: 180.0
+    max-ammo: 500
+    max-smoke-ammo: 6
+    max-fuel: 1000.0
+    fuel-burn-per-block: 0.82
+    fuel-idle-per-sec: 0.09
+    max-forward-speed: 0.29
+    max-reverse-speed: 0.15
+    acceleration: 0.015
+    turn-speed-deg: 1.90
+    turret-yaw-speed-deg: 5.8
+    turret-pitch-speed-deg: 4.0
+    min-pitch-deg: -9.0
+    max-pitch-deg: 85.0
+    reload-seconds: 0.10        # high-ROF 2x30mm 2A38M
+    smoke-cooldown-seconds: 14.0
+    muzzle-velocity: 5.6
+    gravity: 0.008
+    explosion-power: 0.0
+    direct-damage: 24.0
+    shell-blast-damage: 1.6     # minimal damage vs tanks
+    air-damage: 24.0            # high-DPS anti-air stream
+    bullet-damage-multiplier: 2.6
+    shell-damage-multiplier: 1.50
+  paladin:
+    max-hp: 135.0               # lighter SPG armor than MBTs (215-280)
+    max-ammo: 18
+    max-smoke-ammo: 4
+    max-fuel: 1050.0
+    fuel-burn-per-block: 0.90
+    fuel-idle-per-sec: 0.09
+    max-forward-speed: 0.18     # slower than all MBTs (0.23-0.32)
+    max-reverse-speed: 0.09
+    acceleration: 0.008
+    turn-speed-deg: 1.20
+    turret-yaw-speed-deg: 1.6
+    turret-pitch-speed-deg: 1.2
+    min-pitch-deg: -3.0
+    max-pitch-deg: 68.0
+    reload-seconds: 15.0        # heavy 155mm howitzer reload
+    smoke-cooldown-seconds: 16.0
+    muzzle-velocity: 3.8
+    gravity: 0.055
+    explosion-power: 7.4        # huge 155mm HE blast radius
+    direct-damage: 92.0         # massive splash/infantry damage
+    shell-blast-damage: 44.0    # weaker than MBT APFSDS (72-90) vs armor
+    bullet-damage-multiplier: 3.0
+    shell-damage-multiplier: 1.65
+  koalitsiya:
+    max-hp: 150.0               # lighter SPG armor than MBTs
+    max-ammo: 20
+    max-smoke-ammo: 6
+    max-fuel: 1150.0
+    fuel-burn-per-block: 0.85
+    fuel-idle-per-sec: 0.09
+    max-forward-speed: 0.19     # slower than all MBTs
+    max-reverse-speed: 0.10
+    acceleration: 0.009
+    turn-speed-deg: 1.25
+    turret-yaw-speed-deg: 1.8
+    turret-pitch-speed-deg: 1.3
+    min-pitch-deg: -3.0
+    max-pitch-deg: 70.0
+    reload-seconds: 15.0        # heavy 152mm howitzer reload
+    smoke-cooldown-seconds: 15.0
+    muzzle-velocity: 4.0
+    gravity: 0.052
+    explosion-power: 7.8        # heaviest artillery blast radius
+    direct-damage: 98.0
+    shell-blast-damage: 48.0    # lower anti-tank armor damage than MBTs
+    bullet-damage-multiplier: 3.0
+    shell-damage-multiplier: 1.65
+
+aircraft:
+  su57:
+    max-hp: 180.0
+    max-fuel: 1600.0
+    fuel-burn-per-block: 0.55
+    fuel-idle-per-sec: 0.15
+    max-flares: 12
+    flare-cooldown-seconds: 3.0
+    max-speed: 1.65             # fastest stealth interceptor
+    takeoff-speed: 0.58
+    min-cruise-speed: 0.48
+    acceleration: 0.042
+    turn-rate-deg: 3.8
+    pitch-rate-deg: 3.6
+    max-cannon-ammo: 300
+    cannon-cooldown-ticks: 2
+    cannon-speed: 5.6
+    cannon-damage: 11.0
+    cannon-tank-damage: 1.5
+    cannon-spread: 0.015
+    max-rockets: 16
+    rocket-salvo-size: 2
+    rocket-cooldown-seconds: 0.8
+    rocket-speed: 3.8
+    rocket-gravity: 0.014
+    rocket-explosion-power: 3.2
+    rocket-direct-damage: 38.0
+    rocket-tank-blast-damage: 36.0
+
+  su25:
+    max-hp: 290.0               # titanium armored CAS tub
+    max-fuel: 1500.0
+    fuel-burn-per-block: 0.45
+    fuel-idle-per-sec: 0.12
+    max-flares: 16
+    flare-cooldown-seconds: 2.5
+    max-speed: 1.18
+    takeoff-speed: 0.45
+    min-cruise-speed: 0.38
+    acceleration: 0.030
+    turn-rate-deg: 2.8
+    pitch-rate-deg: 2.8
+    max-cannon-ammo: 260
+    cannon-cooldown-ticks: 2
+    cannon-speed: 5.0
+    cannon-damage: 8.5
+    cannon-tank-damage: 3.5
+    cannon-spread: 0.022
+    max-rockets: 8
+    rocket-salvo-size: 1
+    rocket-cooldown-seconds: 1.0
+    rocket-speed: 3.2
+    rocket-gravity: 0.020
+    rocket-explosion-power: 6.2 # heavy S-24B bunker/tank buster
+    rocket-direct-damage: 85.0
+    rocket-tank-blast-damage: 95.0
+
+  f35a:
+    max-hp: 210.0
+    max-fuel: 1700.0
+    fuel-burn-per-block: 0.52
+    fuel-idle-per-sec: 0.14
+    max-flares: 14
+    flare-cooldown-seconds: 2.8
+    max-speed: 1.50
+    takeoff-speed: 0.54
+    min-cruise-speed: 0.44
+    acceleration: 0.038
+    turn-rate-deg: 3.4
+    pitch-rate-deg: 3.3
+    max-cannon-ammo: 320
+    cannon-cooldown-ticks: 2
+    cannon-speed: 5.8
+    cannon-damage: 10.5
+    cannon-tank-damage: 2.2
+    cannon-spread: 0.012
+    max-rockets: 14
+    rocket-salvo-size: 2
+    rocket-cooldown-seconds: 0.75
+    rocket-speed: 4.1
+    rocket-gravity: 0.010
+    rocket-explosion-power: 4.2
+    rocket-direct-damage: 50.0
+    rocket-tank-blast-damage: 54.0
+
+  a10c:
+    max-hp: 320.0               # flying tank survivability
+    max-fuel: 1850.0
+    fuel-burn-per-block: 0.40
+    fuel-idle-per-sec: 0.10
+    max-flares: 20
+    flare-cooldown-seconds: 2.2
+    max-speed: 1.05
+    takeoff-speed: 0.40
+    min-cruise-speed: 0.34
+    acceleration: 0.028
+    turn-rate-deg: 3.1
+    pitch-rate-deg: 2.9
+    max-cannon-ammo: 600
+    cannon-cooldown-ticks: 1    # 20 RPS GAU-8 BRRRT
+    cannon-speed: 5.2
+    cannon-damage: 9.0
+    cannon-tank-damage: 5.5     # shreds MBT roof armor
+    cannon-spread: 0.028
+    max-rockets: 20
+    rocket-salvo-size: 2
+    rocket-cooldown-seconds: 0.7
+    rocket-speed: 3.5
+    rocket-gravity: 0.016
+    rocket-explosion-power: 4.8
+    rocket-direct-damage: 56.0
+    rocket-tank-blast-damage: 62.0
+
+# Compatibility IDs for ItemsAdder, Nexo, and MythicMobs items
+compat:
+  itemsadder:
+    shell: "sunspire:shell"
+    artillery_shell: "sunspire:artillery_shell"
+    fuel: "sunspire:fuel"
+    smoke: "sunspire:smoke"
+    tow_cable: "sunspire:tow_cable"
+    rocket_nur: "sunspire:rocket_nur"
+    aircraft_ammo: "sunspire:aircraft_ammo"
+    flare_cartridge: "sunspire:flare_cartridge"
+    tank_t90m: "sunspire:tank_t90m"
+    tank_leopard2a6m: "sunspire:tank_leopard2a6m"
+    tank_m1a1: "sunspire:tank_m1a1"
+    tank_raamsagol: "sunspire:tank_raamsagol"
+    tank_gepard: "sunspire:tank_gepard"
+    tank_tunguska: "sunspire:tank_tunguska"
+    tank_paladin: "sunspire:tank_paladin"
+    tank_koalitsiya: "sunspire:tank_koalitsiya"
+    plane_su57: "sunspire:plane_su57"
+    plane_su25: "sunspire:plane_su25"
+    plane_f35a: "sunspire:plane_f35a"
+    plane_a10c: "sunspire:plane_a10c"
+  nexo:
+    shell: "sunspire_shell"
+    artillery_shell: "sunspire_artillery_shell"
+    fuel: "sunspire_fuel"
+    smoke: "sunspire_smoke"
+    tow_cable: "sunspire_tow_cable"
+    rocket_nur: "sunspire_rocket_nur"
+    aircraft_ammo: "sunspire_aircraft_ammo"
+    flare_cartridge: "sunspire_flare_cartridge"
+    tank_t90m: "sunspire_tank_t90m"
+    tank_leopard2a6m: "sunspire_tank_leopard2a6m"
+    tank_m1a1: "sunspire_tank_m1a1"
+    tank_raamsagol: "sunspire_tank_raamsagol"
+    tank_gepard: "sunspire_tank_gepard"
+    tank_tunguska: "sunspire_tank_tunguska"
+    tank_paladin: "sunspire_tank_paladin"
+    tank_koalitsiya: "sunspire_tank_koalitsiya"
+    plane_su57: "sunspire_plane_su57"
+    plane_su25: "sunspire_plane_su25"
+    plane_f35a: "sunspire_plane_f35a"
+    plane_a10c: "sunspire_plane_a10c"
+  mythicmobs:
+    shell: "sunspire_shell"
+    artillery_shell: "sunspire_artillery_shell"
+    fuel: "sunspire_fuel"
+    smoke: "sunspire_smoke"
+    tow_cable: "sunspire_tow_cable"
+    rocket_nur: "sunspire_rocket_nur"
+    aircraft_ammo: "sunspire_aircraft_ammo"
+    flare_cartridge: "sunspire_flare_cartridge"
+    tank_t90m: "sunspire_tank_t90m"
+    tank_leopard2a6m: "sunspire_tank_leopard2a6m"
+    tank_m1a1: "sunspire_tank_m1a1"
+    tank_raamsagol: "sunspire_tank_raamsagol"
+    tank_gepard: "sunspire_tank_gepard"
+    tank_tunguska: "sunspire_tank_tunguska"
+    tank_paladin: "sunspire_tank_paladin"
+    tank_koalitsiya: "sunspire_tank_koalitsiya"
+    plane_su57: "sunspire_plane_su57"
+    plane_su25: "sunspire_plane_su25"
+    plane_f35a: "sunspire_plane_f35a"
+    plane_a10c: "sunspire_plane_a10c"

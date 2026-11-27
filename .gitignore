@@ -1,0 +1,23 @@
+# Build outputs & caches
+plugin/build/
+plugin/.gradle/
+plugin/libs/
+plugin/src/main/resources/natives/
+rust-physics/target/
+sunspire_modern_resourcepack.zip
+*.jar
+!plugin/gradle/wrapper/gradle-wrapper.jar
+
+# Large local 3D reference downloads used only offline by asset scripts
+ref_aircraft/
+ref_model/
+ref_support/
+ref_tanks/
+
+# OS / IDE / Python junk
+.DS_Store
+__pycache__/
+*.pyc
+.idea/
+*.iml
+.vscode/

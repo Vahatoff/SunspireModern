@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "sunspire:item/gui_panel_trim"
+  }
+}

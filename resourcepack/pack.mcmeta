@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "Sunspire Modern Military Pack (4 MBTs, 2 SPAAGs, 2 SPGs, 4 Jets & Ordnance)",
+    "min_format": [
+      84,
+      0
+    ],
+    "max_format": [
+      97,
+      0
+    ]
+  }
+}
